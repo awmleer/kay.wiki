@@ -1,0 +1,3 @@
+Welcome to the kay wiki!
+
+If you have any problem, feel free to submit an [issue](https://github.com/awmleer/kay/issues/new) or email me (awmleer@sparker.xyz).
